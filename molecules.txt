@@ -1,0 +1,17 @@
+#molecule electrons orbitals charge spin
+silane.xyz 18 21 0 0
+silane_1.040.xyz 18 21 0 0 
+silane_1.262.xyz 18 21 0 0
+silane_1.485.xyz 18 21 0 0
+silane_1.708.xyz 18 21 0 0
+silane_1.931.xyz 18 21 0 0
+silane_2.153.xyz 18 21 0 0
+silane_2.376.xyz 18 21 0 0
+silane_2.599.xyz 18 21 0 0
+silane_2.822.xyz 18 21 0 0
+silane_3.044.xyz 18 21 0 0
+silane_3.267.xyz 18 21 0 0
+silane_3.490.xyz 18 21 0 0
+silane_3.713.xyz 18 21 0 0
+silane_3.935.xyz 18 21 0 0
+silane_4.158.xyz 18 21 0 0

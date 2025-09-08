@@ -1,0 +1,216 @@
+
+
+******** <class 'pyscf.scf.hf_symm.SymAdaptedRHF'> ********
+method = SymAdaptedRHF
+initial guess = minao
+damping factor = 0
+level_shift factor = 0
+DIIS = <class 'pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 8
+diis_damp = 0
+SCF conv_tol = 1e-09
+SCF conv_tol_grad = None
+SCF max_cycles = 400
+direct_scf = True
+direct_scf_tol = 1e-13
+chkfile to save SCF result = /tmp/tmpeil9gyo9
+max_memory 300000 MB (current use 101 MB)
+Set gradient conv threshold to 3.16228e-05
+Initial guess from minao.
+init E= -289.875320032503
+HOMO (B1) = -0.190930775588279  LUMO (A) = -0.171910332296195
+cycle= 1 E= -290.364885529159  delta_E= -0.49  |g|= 0.297  |ddm|= 1.62
+HOMO (B2) = -0.324605573688247  LUMO (A) = -0.167054766620918
+cycle= 2 E= -290.361541856436  delta_E= 0.00334  |g|= 0.411  |ddm|= 1.41
+HOMO (B3) = -0.297392941818287  LUMO (A) = -0.158836194998412
+cycle= 3 E= -290.471078607446  delta_E= -0.11  |g|= 0.0241  |ddm|= 0.662
+HOMO (B1) = -0.303602896985718  LUMO (A) = -0.159400029721533
+cycle= 4 E= -290.471693571783  delta_E= -0.000615  |g|= 0.00876  |ddm|= 0.0549
+HOMO (B1) = -0.303580789620099  LUMO (A) = -0.158603335212339
+cycle= 5 E= -290.471803157034  delta_E= -0.00011  |g|= 0.00151  |ddm|= 0.0331
+HOMO (B1) = -0.30375536965857  LUMO (A) = -0.158465873487837
+cycle= 6 E= -290.471805991339  delta_E= -2.83e-06  |g|= 0.000272  |ddm|= 0.00696
+HOMO (B3) = -0.303774230448302  LUMO (A) = -0.158446774006565
+cycle= 7 E= -290.471806050295  delta_E= -5.9e-08  |g|= 1.47e-05  |ddm|= 0.00118
+HOMO (B1) = -0.303772160863219  LUMO (A) = -0.15844990411596
+cycle= 8 E= -290.471806050635  delta_E= -3.4e-10  |g|= 1.31e-06  |ddm|= 7.12e-05
+HOMO (B3) = -0.303771995797992  LUMO (A) = -0.158449686362028
+Extra cycle  E= -290.471806050634  delta_E= 3.41e-13  |g|= 6.47e-07  |ddm|= 4.25e-06
+converged SCF energy = -290.471806050634
+rhf_internal: lowest eigs of H = [0.34010954 0.95121676 1.6923433 ]
+<class 'pyscf.scf.hf_symm.SymAdaptedRHF'> wavefunction is stable in the internal stability analysis
+
+
+
+
+******** <class 'pyscf.soscf.newton_ah.SecondOrderSymAdaptedRHF'> ********
+method = SecondOrderSymAdaptedRHF
+initial guess = minao
+damping factor = 0
+level_shift factor = 0
+DIIS = <class 'pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 8
+diis_damp = 0
+SCF conv_tol = 1e-09
+SCF conv_tol_grad = None
+SCF max_cycles = 400
+direct_scf = True
+direct_scf_tol = 1e-13
+chkfile to save SCF result = /tmp/tmpeil9gyo9
+max_memory 300000 MB (current use 157 MB)
+******** <class 'pyscf.scf.hf_symm.SymAdaptedRHF'> Newton solver flags ********
+SCF tol = 1e-09
+conv_tol_grad = None
+max. SCF cycles = 400
+direct_scf = True
+direct_scf_tol = 1e-13
+chkfile to save SCF result = /tmp/tmpeil9gyo9
+max_cycle_inner = 12
+max_stepsize = 0.05
+ah_start_tol = 1e+09
+ah_level_shift = 0
+ah_conv_tol = 1e-12
+ah_lindep = 1e-14
+ah_start_cycle = 1
+ah_max_cycle = 40
+ah_grad_trust_region = 2.5
+kf_interval = 4
+kf_trust_region = 5
+canonicalization = True
+max_memory 300000 MB (current use 157 MB)
+Set conv_tol_grad to 3.16228e-05
+HOMO (B3) = -0.303772111434041  LUMO (A) = -0.15844970629084
+Initial guess E= -290.471806050634  |g|= 6.46709e-07
+macro= 0  E= -290.471806050637  delta_E= -2.27374e-12  |g|= 6.46709e-07  1 KF 2 JK
+Canonicalize SCF orbitals
+macro X = 1  E=-290.471806050637  |g|= 6.46709e-07  total 2 KF 4 JK
+converged SCF energy = -290.471806050637
+rhf_internal: lowest eigs of H = [0.34010954 0.95121676 1.6923433 ]
+<class 'pyscf.scf.hf_symm.SymAdaptedRHF'> wavefunction is stable in the internal stability analysis
+Running HCI
+niter=1 eps=0.1 e_vals[0]=np.float64(-290.4718060506356) delta_e=np.float64(0.0) dets_added=0 num_determinants=1
+niter=2 eps=0.07943282347242815 e_vals[0]=np.float64(-290.54468537086024) delta_e=np.float64(0.07287932022461518) dets_added=3 num_determinants=4
+niter=3 eps=0.07943282347242815 e_vals[0]=np.float64(-290.54468537086024) delta_e=np.float64(0.0) dets_added=0 num_determinants=4
+niter=4 eps=0.06309573444801933 e_vals[0]=np.float64(-290.54468537086024) delta_e=np.float64(0.0) dets_added=0 num_determinants=4
+niter=5 eps=0.050118723362727234 e_vals[0]=np.float64(-290.54468537086024) delta_e=np.float64(0.0) dets_added=0 num_determinants=4
+niter=6 eps=0.03981071705534973 e_vals[0]=np.float64(-290.5628918769246) delta_e=np.float64(0.018206506064359473) dets_added=6 num_determinants=10
+niter=7 eps=0.03981071705534973 e_vals[0]=np.float64(-290.5628918769246) delta_e=np.float64(0.0) dets_added=0 num_determinants=10
+niter=8 eps=0.03162277660168379 e_vals[0]=np.float64(-290.66697493338415) delta_e=np.float64(0.10408305645955807) dets_added=18 num_determinants=28
+niter=9 eps=0.03162277660168379 e_vals[0]=np.float64(-290.66697493338415) delta_e=np.float64(0.0) dets_added=0 num_determinants=28
+niter=10 eps=0.025118864315095798 e_vals[0]=np.float64(-290.6709142413755) delta_e=np.float64(0.003939307991345231) dets_added=9 num_determinants=37
+niter=11 eps=0.025118864315095798 e_vals[0]=np.float64(-290.6709142413755) delta_e=np.float64(0.0) dets_added=0 num_determinants=37
+niter=12 eps=0.019952623149688792 e_vals[0]=np.float64(-290.67246038711727) delta_e=np.float64(0.001546145741770033) dets_added=10 num_determinants=47
+niter=13 eps=0.019952623149688792 e_vals[0]=np.float64(-290.67246038711727) delta_e=np.float64(0.0) dets_added=0 num_determinants=47
+niter=14 eps=0.01584893192461113 e_vals[0]=np.float64(-290.69607690350654) delta_e=np.float64(0.023616516389267872) dets_added=96 num_determinants=143
+niter=15 eps=0.01584893192461113 e_vals[0]=np.float64(-290.69607690350654) delta_e=np.float64(0.0) dets_added=0 num_determinants=143
+niter=16 eps=0.012589254117941668 e_vals[0]=np.float64(-290.6978120512387) delta_e=np.float64(0.001735147732176756) dets_added=45 num_determinants=188
+niter=17 eps=0.012589254117941668 e_vals[0]=np.float64(-290.6978120512387) delta_e=np.float64(0.0) dets_added=0 num_determinants=188
+niter=18 eps=0.009999999999999997 e_vals[0]=np.float64(-290.7054872269877) delta_e=np.float64(0.007675175749000118) dets_added=92 num_determinants=280
+niter=19 eps=0.009999999999999997 e_vals[0]=np.float64(-290.7054872269877) delta_e=np.float64(0.0) dets_added=0 num_determinants=280
+niter=20 eps=0.007943282347242812 e_vals[0]=np.float64(-290.7250877220537) delta_e=np.float64(0.019600495065958512) dets_added=50 num_determinants=330
+niter=21 eps=0.007943282347242812 e_vals[0]=np.float64(-290.7250877220537) delta_e=np.float64(0.0) dets_added=0 num_determinants=330
+niter=22 eps=0.00630957344480193 e_vals[0]=np.float64(-290.73376274357605) delta_e=np.float64(0.008675021522378756) dets_added=120 num_determinants=450
+niter=23 eps=0.00630957344480193 e_vals[0]=np.float64(-290.7374195967842) delta_e=np.float64(0.003656853208156008) dets_added=36 num_determinants=486
+niter=24 eps=0.00630957344480193 e_vals[0]=np.float64(-290.7374972242453) delta_e=np.float64(7.762746110984153e-05) dets_added=24 num_determinants=510
+niter=25 eps=0.00630957344480193 e_vals[0]=np.float64(-290.7374972242453) delta_e=np.float64(0.0) dets_added=0 num_determinants=510
+niter=26 eps=0.005011872336272721 e_vals[0]=np.float64(-290.77593417713365) delta_e=np.float64(0.0384369528883326) dets_added=183 num_determinants=693
+niter=27 eps=0.005011872336272721 e_vals[0]=np.float64(-290.77593417713365) delta_e=np.float64(0.0) dets_added=0 num_determinants=693
+niter=28 eps=0.003981071705534971 e_vals[0]=np.float64(-290.7877407079153) delta_e=np.float64(0.011806530781655056) dets_added=344 num_determinants=1037
+niter=29 eps=0.003981071705534971 e_vals[0]=np.float64(-290.79498278012693) delta_e=np.float64(0.007242072211624873) dets_added=60 num_determinants=1097
+niter=30 eps=0.003981071705534971 e_vals[0]=np.float64(-290.79531521733145) delta_e=np.float64(0.00033243720451991976) dets_added=6 num_determinants=1103
+niter=31 eps=0.003981071705534971 e_vals[0]=np.float64(-290.79531521733145) delta_e=np.float64(0.0) dets_added=0 num_determinants=1103
+niter=32 eps=0.003162277660168378 e_vals[0]=np.float64(-290.81136871375014) delta_e=np.float64(0.016053496418692248) dets_added=754 num_determinants=1857
+niter=33 eps=0.003162277660168378 e_vals[0]=np.float64(-290.8114727984488) delta_e=np.float64(0.00010408469864842118) dets_added=78 num_determinants=1935
+niter=34 eps=0.003162277660168378 e_vals[0]=np.float64(-290.8114727984488) delta_e=np.float64(0.0) dets_added=0 num_determinants=1935
+niter=35 eps=0.002511886431509579 e_vals[0]=np.float64(-290.81724227979765) delta_e=np.float64(0.005769481348863792) dets_added=650 num_determinants=2585
+niter=36 eps=0.002511886431509579 e_vals[0]=np.float64(-290.82184602617383) delta_e=np.float64(0.004603746376176332) dets_added=30 num_determinants=2615
+niter=37 eps=0.002511886431509579 e_vals[0]=np.float64(-290.8218783536838) delta_e=np.float64(3.232750998449774e-05) dets_added=24 num_determinants=2639
+niter=38 eps=0.002511886431509579 e_vals[0]=np.float64(-290.8218783536838) delta_e=np.float64(0.0) dets_added=0 num_determinants=2639
+niter=39 eps=0.0019952623149688785 e_vals[0]=np.float64(-290.83015969550644) delta_e=np.float64(0.008281341822623745) dets_added=1017 num_determinants=3656
+niter=40 eps=0.0019952623149688785 e_vals[0]=np.float64(-290.83284793819473) delta_e=np.float64(0.002688242688293485) dets_added=124 num_determinants=3780
+niter=41 eps=0.0019952623149688785 e_vals[0]=np.float64(-290.8337495275859) delta_e=np.float64(0.0009015893911623607) dets_added=28 num_determinants=3808
+niter=42 eps=0.0019952623149688785 e_vals[0]=np.float64(-290.83471706872234) delta_e=np.float64(0.0009675411364469255) dets_added=144 num_determinants=3952
+niter=43 eps=0.0019952623149688785 e_vals[0]=np.float64(-290.83476385813816) delta_e=np.float64(4.678941581914842e-05) dets_added=24 num_determinants=3976
+niter=44 eps=0.0019952623149688785 e_vals[0]=np.float64(-290.83476385813816) delta_e=np.float64(0.0) dets_added=0 num_determinants=3976
+niter=45 eps=0.0015848931924611126 e_vals[0]=np.float64(-290.84558057116334) delta_e=np.float64(0.010816713025178615) dets_added=2231 num_determinants=6207
+niter=46 eps=0.0015848931924611126 e_vals[0]=np.float64(-290.8460528028486) delta_e=np.float64(0.0004722316852507902) dets_added=276 num_determinants=6483
+niter=47 eps=0.0015848931924611126 e_vals[0]=np.float64(-290.8461218134442) delta_e=np.float64(6.901059560959766e-05) dets_added=144 num_determinants=6627
+niter=48 eps=0.0015848931924611126 e_vals[0]=np.float64(-290.8461218134442) delta_e=np.float64(0.0) dets_added=0 num_determinants=6627
+niter=49 eps=0.0012589254117941664 e_vals[0]=np.float64(-290.85119968089913) delta_e=np.float64(0.005077867454929219) dets_added=2687 num_determinants=9314
+niter=50 eps=0.0012589254117941664 e_vals[0]=np.float64(-290.8515032460487) delta_e=np.float64(0.00030356514957929903) dets_added=312 num_determinants=9626
+niter=51 eps=0.0012589254117941664 e_vals[0]=np.float64(-290.851506260739) delta_e=np.float64(3.014690264535602e-06) dets_added=24 num_determinants=9650
+niter=52 eps=0.0012589254117941664 e_vals[0]=np.float64(-290.851506260739) delta_e=np.float64(0.0) dets_added=0 num_determinants=9650
+niter=53 eps=0.0009999999999999994 e_vals[0]=np.float64(-290.85514327817157) delta_e=np.float64(0.0036370174325952576) dets_added=3395 num_determinants=13045
+niter=54 eps=0.0009999999999999994 e_vals[0]=np.float64(-290.85602094818853) delta_e=np.float64(0.0008776700169619289) dets_added=386 num_determinants=13431
+niter=55 eps=0.0009999999999999994 e_vals[0]=np.float64(-290.8562606410821) delta_e=np.float64(0.00023969289355818546) dets_added=302 num_determinants=13733
+niter=56 eps=0.0009999999999999994 e_vals[0]=np.float64(-290.85628238814445) delta_e=np.float64(2.174706236246493e-05) dets_added=102 num_determinants=13835
+niter=57 eps=0.0009999999999999994 e_vals[0]=np.float64(-290.85628238814445) delta_e=np.float64(0.0) dets_added=0 num_determinants=13835
+niter=58 eps=0.000794328234724281 e_vals[0]=np.float64(-290.8603225049769) delta_e=np.float64(0.0040401168324706305) dets_added=3565 num_determinants=17400
+niter=59 eps=0.000794328234724281 e_vals[0]=np.float64(-290.86046370218236) delta_e=np.float64(0.00014119720543703806) dets_added=411 num_determinants=17811
+niter=60 eps=0.000794328234724281 e_vals[0]=np.float64(-290.86047796108846) delta_e=np.float64(1.4258906105624192e-05) dets_added=42 num_determinants=17853
+niter=61 eps=0.000794328234724281 e_vals[0]=np.float64(-290.86047796108846) delta_e=np.float64(0.0) dets_added=0 num_determinants=17853
+niter=62 eps=0.0006309573444801929 e_vals[0]=np.float64(-290.86175270665547) delta_e=np.float64(0.0012747455670023555) dets_added=5313 num_determinants=23166
+niter=63 eps=0.0006309573444801929 e_vals[0]=np.float64(-290.86182010810506) delta_e=np.float64(6.740144959849204e-05) dets_added=136 num_determinants=23302
+niter=64 eps=0.0006309573444801929 e_vals[0]=np.float64(-290.86182010810506) delta_e=np.float64(0.0) dets_added=0 num_determinants=23302
+niter=65 eps=0.000501187233627272 e_vals[0]=np.float64(-290.86273002944455) delta_e=np.float64(0.0009099213394847538) dets_added=5975 num_determinants=29277
+niter=66 eps=0.000501187233627272 e_vals[0]=np.float64(-290.8627333698039) delta_e=np.float64(3.340359342018928e-06) dets_added=24 num_determinants=29301
+niter=67 eps=0.000501187233627272 e_vals[0]=np.float64(-290.8627333698039) delta_e=np.float64(0.0) dets_added=0 num_determinants=29301
+niter=68 eps=0.000398107170553497 e_vals[0]=np.float64(-290.863498314747) delta_e=np.float64(0.0007649449431141875) dets_added=8353 num_determinants=37654
+niter=69 eps=0.000398107170553497 e_vals[0]=np.float64(-290.8634991030828) delta_e=np.float64(7.88335796642059e-07) dets_added=48 num_determinants=37702
+niter=70 eps=0.000398107170553497 e_vals[0]=np.float64(-290.8634996581487) delta_e=np.float64(5.550659238906519e-07) dets_added=36 num_determinants=37738
+niter=71 eps=0.000398107170553497 e_vals[0]=np.float64(-290.8634996581487) delta_e=np.float64(0.0) dets_added=0 num_determinants=37738
+niter=72 eps=0.0003162277660168378 e_vals[0]=np.float64(-290.8642679051849) delta_e=np.float64(0.0007682470361487503) dets_added=10542 num_determinants=48280
+niter=73 eps=0.0003162277660168378 e_vals[0]=np.float64(-290.86427884270284) delta_e=np.float64(1.0937517970432964e-05) dets_added=171 num_determinants=48451
+niter=74 eps=0.0003162277660168378 e_vals[0]=np.float64(-290.86427884270284) delta_e=np.float64(0.0) dets_added=0 num_determinants=48451
+niter=75 eps=0.0002511886431509579 e_vals[0]=np.float64(-290.8648839554314) delta_e=np.float64(0.0006051127285786606) dets_added=13974 num_determinants=62425
+niter=76 eps=0.0002511886431509579 e_vals[0]=np.float64(-290.8648951825568) delta_e=np.float64(1.1227125355617318e-05) dets_added=336 num_determinants=62761
+niter=77 eps=0.0002511886431509579 e_vals[0]=np.float64(-290.86489827573865) delta_e=np.float64(3.0931818741919415e-06) dets_added=12 num_determinants=62773
+niter=78 eps=0.0002511886431509579 e_vals[0]=np.float64(-290.86489827573865) delta_e=np.float64(0.0) dets_added=0 num_determinants=62773
+niter=79 eps=0.00019952623149688788 e_vals[0]=np.float64(-290.86554907473635) delta_e=np.float64(0.000650798997696711) dets_added=20234 num_determinants=83007
+niter=80 eps=0.00019952623149688788 e_vals[0]=np.float64(-290.8655946156962) delta_e=np.float64(4.554095983166917e-05) dets_added=756 num_determinants=83763
+niter=81 eps=0.00019952623149688788 e_vals[0]=np.float64(-290.8655948284596) delta_e=np.float64(2.1276343886711402e-07) dets_added=42 num_determinants=83805
+niter=82 eps=0.00019952623149688788 e_vals[0]=np.float64(-290.8655948284596) delta_e=np.float64(0.0) dets_added=0 num_determinants=83805
+niter=83 eps=0.00015848931924611128 e_vals[0]=np.float64(-290.8661420142985) delta_e=np.float64(0.0005471858388546025) dets_added=24809 num_determinants=108614
+niter=84 eps=0.00015848931924611128 e_vals[0]=np.float64(-290.86617874404925) delta_e=np.float64(3.672975077506635e-05) dets_added=606 num_determinants=109220
+niter=85 eps=0.00015848931924611128 e_vals[0]=np.float64(-290.86618412168195) delta_e=np.float64(5.377632703584823e-06) dets_added=96 num_determinants=109316
+niter=86 eps=0.00015848931924611128 e_vals[0]=np.float64(-290.86618412168195) delta_e=np.float64(0.0) dets_added=0 num_determinants=109316
+niter=87 eps=0.00012589254117941666 e_vals[0]=np.float64(-290.8665720153622) delta_e=np.float64(0.0003878936802266253) dets_added=32557 num_determinants=141873
+niter=88 eps=0.00012589254117941666 e_vals[0]=np.float64(-290.8665755419976) delta_e=np.float64(3.5266353961560526e-06) dets_added=264 num_determinants=142137
+niter=89 eps=0.00012589254117941666 e_vals[0]=np.float64(-290.8665755419976) delta_e=np.float64(0.0) dets_added=0 num_determinants=142137
+niter=90 eps=9.999999999999995e-05 e_vals[0]=np.float64(-290.86680259513395) delta_e=np.float64(0.00022705313637061408) dets_added=39584 num_determinants=181721
+niter=91 eps=9.999999999999995e-05 e_vals[0]=np.float64(-290.86680850487267) delta_e=np.float64(5.909738717946311e-06) dets_added=486 num_determinants=182207
+niter=92 eps=9.999999999999995e-05 e_vals[0]=np.float64(-290.8668089015436) delta_e=np.float64(3.966709414271463e-07) dets_added=96 num_determinants=182303
+niter=93 eps=9.999999999999995e-05 e_vals[0]=np.float64(-290.8668089015436) delta_e=np.float64(0.0) dets_added=0 num_determinants=182303
+niter=94 eps=7.943282347242811e-05 e_vals[0]=np.float64(-290.86697989355673) delta_e=np.float64(0.00017099201312475998) dets_added=45930 num_determinants=228233
+niter=95 eps=7.943282347242811e-05 e_vals[0]=np.float64(-290.86698454447577) delta_e=np.float64(4.650919038340362e-06) dets_added=498 num_determinants=228731
+niter=96 eps=7.943282347242811e-05 e_vals[0]=np.float64(-290.8669847050524) delta_e=np.float64(1.605766328793834e-07) dets_added=18 num_determinants=228749
+niter=97 eps=7.943282347242811e-05 e_vals[0]=np.float64(-290.8669847050524) delta_e=np.float64(0.0) dets_added=0 num_determinants=228749
+niter=98 eps=6.309573444801929e-05 e_vals[0]=np.float64(-290.8671002856194) delta_e=np.float64(0.00011558056701233) dets_added=58954 num_determinants=287703
+niter=99 eps=6.309573444801929e-05 e_vals[0]=np.float64(-290.8671017833164) delta_e=np.float64(1.4976969850977184e-06) dets_added=288 num_determinants=287991
+niter=100 eps=6.309573444801929e-05 e_vals[0]=np.float64(-290.8671017833164) delta_e=np.float64(0.0) dets_added=0 num_determinants=287991
+niter=101 eps=5.0118723362727204e-05 e_vals[0]=np.float64(-290.86717960902865) delta_e=np.float64(7.782571225334323e-05) dets_added=73299 num_determinants=361290
+niter=102 eps=5.0118723362727204e-05 e_vals[0]=np.float64(-290.8671799367392) delta_e=np.float64(3.27710552028293e-07) dets_added=336 num_determinants=361626
+niter=103 eps=5.0118723362727204e-05 e_vals[0]=np.float64(-290.8671799367392) delta_e=np.float64(0.0) dets_added=0 num_determinants=361626
+niter=104 eps=3.981071705534971e-05 e_vals[0]=np.float64(-290.8672405100926) delta_e=np.float64(6.0573353380277695e-05) dets_added=88768 num_determinants=450394
+niter=105 eps=3.981071705534971e-05 e_vals[0]=np.float64(-290.8672407538021) delta_e=np.float64(2.4370950768570765e-07) dets_added=312 num_determinants=450706
+niter=106 eps=3.981071705534971e-05 e_vals[0]=np.float64(-290.8672407538021) delta_e=np.float64(0.0) dets_added=0 num_determinants=450706
+niter=107 eps=3.162277660168378e-05 e_vals[0]=np.float64(-290.8672870216511) delta_e=np.float64(4.626784902939107e-05) dets_added=112280 num_determinants=562986
+niter=108 eps=3.162277660168378e-05 e_vals[0]=np.float64(-290.86728727298055) delta_e=np.float64(2.513294248274178e-07) dets_added=702 num_determinants=563688
+niter=109 eps=3.162277660168378e-05 e_vals[0]=np.float64(-290.86728727298055) delta_e=np.float64(0.0) dets_added=0 num_determinants=563688
+niter=110 eps=2.511886431509579e-05 e_vals[0]=np.float64(-290.867323674362) delta_e=np.float64(3.640138146465688e-05) dets_added=135336 num_determinants=699024
+niter=111 eps=2.511886431509579e-05 e_vals[0]=np.float64(-290.86732384403894) delta_e=np.float64(1.696769231784856e-07) dets_added=528 num_determinants=699552
+niter=112 eps=2.511886431509579e-05 e_vals[0]=np.float64(-290.8673238447571) delta_e=np.float64(7.181597538874485e-10) dets_added=12 num_determinants=699564
+niter=113 eps=2.511886431509579e-05 e_vals[0]=np.float64(-290.8673238447571) delta_e=np.float64(0.0) dets_added=0 num_determinants=699564
+niter=114 eps=1.995262314968879e-05 e_vals[0]=np.float64(-290.8673507644241) delta_e=np.float64(2.6919666993308056e-05) dets_added=166059 num_determinants=865623
+niter=115 eps=1.995262314968879e-05 e_vals[0]=np.float64(-290.86735083142145) delta_e=np.float64(6.699735877191415e-08) dets_added=570 num_determinants=866193
+niter=116 eps=1.995262314968879e-05 e_vals[0]=np.float64(-290.86735083142145) delta_e=np.float64(0.0) dets_added=0 num_determinants=866193
+niter=117 eps=1.584893192461113e-05 e_vals[0]=np.float64(-290.8673710190395) delta_e=np.float64(2.0187618076761282e-05) dets_added=204804 num_determinants=1070997
+niter=118 eps=1.584893192461113e-05 e_vals[0]=np.float64(-290.8673712063025) delta_e=np.float64(1.872629695753858e-07) dets_added=726 num_determinants=1071723
+niter=119 eps=1.584893192461113e-05 e_vals[0]=np.float64(-290.86737121058235) delta_e=np.float64(4.279854692867957e-09) dets_added=72 num_determinants=1071795
+niter=120 eps=1.584893192461113e-05 e_vals[0]=np.float64(-290.86737121058235) delta_e=np.float64(0.0) dets_added=0 num_determinants=1071795
+niter=121 eps=1.258925411794167e-05 e_vals[0]=np.float64(-290.86738426194967) delta_e=np.float64(1.3051367318439588e-05) dets_added=243605 num_determinants=1315400
+niter=122 eps=1.258925411794167e-05 e_vals[0]=np.float64(-290.8673842818961) delta_e=np.float64(1.9946412521676393e-08) dets_added=504 num_determinants=1315904
+niter=123 eps=1.258925411794167e-05 e_vals[0]=np.float64(-290.8673842818961) delta_e=np.float64(0.0) dets_added=0 num_determinants=1315904
+niter=124 eps=9.999999999999997e-06 e_vals[0]=np.float64(-290.8673938667029) delta_e=np.float64(9.584806832663162e-06) dets_added=276578 num_determinants=1592482
